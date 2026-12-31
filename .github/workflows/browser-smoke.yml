@@ -14,3 +14,6 @@ jobs:
 
       - name: Exercise separate portfolio concept at 320/390/1280px
         run: python3 scripts/portfolio-browser-smoke.py
+
+      - name: Exercise photo-rich independent full demo at 320/390/1280px
+        run: python3 scripts/full-demo-browser-smoke.py
