@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="referrer" content="no-referrer">
+  <meta name="theme-color" content="#f8f6ef">
+  <meta name="description" content="Riva Bella Gazipaşa için hazırlanmış konsept restoran ve dijital menü deneyimi.">
+  <title>Riva Bella · Gazipaşa</title>
+  <link rel="preload" as="image" href="https://riva-bella-gazipasa-concept.safalex.chatgpt.site/assets/seaside.webp">
+  <link rel="stylesheet" href="style.css?v=full-demo-qa-20261231">
+  <script defer src="menu-data.js"></script>
+  <script defer src="menu-translations.js?v=full-demo-qa-20261231"></script>
+  <script defer src="menu-images.js?v=full-demo-qa-20261231"></script>
+  <script defer src="app.js?v=full-demo-qa-20261231"></script>
+</head>
+<body>
+  <a class="skip" href="#menu" data-i18n="skip">Menüye geç</a>
+  <div class="concept-strip" data-i18n="demo">TASARIM KONSEPTİ · RESMÎ SİTE DEĞİLDİR · SİPARİŞ YOK</div>
+  <header class="topbar">
+    <a class="brand" href="#top" aria-label="Riva Bella"><span class="riva-logo header-logo"><img src="https://riva-bella-gazipasa-concept.safalex.chatgpt.site/assets/riva-original.jpg" alt="Riva Bella" width="640" height="480"></span></a>
+    <nav class="desktop-nav" aria-label="Navigasyon" data-i18n-label="navigationLabel"><a href="#discover" data-i18n="discoverNav">Keşfet</a><a href="#menu" data-i18n="menuNav">Menü</a><a href="#visit" data-i18n="visitNav">Bize ulaşın</a></nav>
+    <div class="header-actions">
+      <label class="lang-label"><span class="sr-only" data-i18n="language">Dil</span><select id="language" aria-label="Dil" data-i18n-label="language"><option value="tr">TR</option><option value="en">EN</option><option value="ru">RU</option></select></label>
+      <button class="bag" id="open-cart" type="button"><span aria-hidden="true">◡</span><span class="bag-label" data-i18n="mySelection">Seçimlerim</span><b id="cart-count">0</b></button>
+    </div>
+  </header>
+  <main id="top">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-content wrap">
+        <p class="eyebrow light">GAZİPAŞA · ANTALYA <span>•</span> RESTAURANT &amp; BAR</p>
+        <h1 id="hero-title" data-i18n-html="heroTitle">Denizle başlayan<br><em>güzel anlar.</em></h1>
+        <p class="hero-description" data-i18n="heroDesc">Güzel sofralar, Akdeniz esintisi ve birlikte geçirilen anlar.</p>
+        <div class="hero-buttons"><a class="button primary" href="#menu"><span data-i18n="exploreMenu">Menüyü keşfet</span> <span aria-hidden="true">↗</span></a><a class="button glass" href="#quick-choice" data-i18n="helpChoose">Seçmeme yardım et</a><a class="button glass" href="#visit" data-i18n="findUs">Bizi bulun</a></div>
+      </div>
+      <div class="hero-caption wrap"><span data-i18n="heroNote">AKDENİZ'DEN İLHAMLA</span><span data-i18n="illustrative">KONSEPT GÖRSELİ</span></div>
+    </section>
+    <section class="intro wrap" id="discover">
+      <div><p class="eyebrow" data-i18n="discoverEyebrow">GÜNÜN HER ANI</p><h2 data-i18n-html="discoverTitle">Bir masa, <em>birçok güzel an.</em></h2></div>
+      <p data-i18n="discoverDesc">Kahvaltıdan akşam sofrasına, menüden size iyi gelen lezzetleri seçin.</p>
+    </section>
+    <section class="featured wrap" aria-label="Menüden seçmeler" data-i18n-label="featuredLabel">
+      <article class="feature-card"><div class="feature-image"><img src="https://riva-bella-gazipasa-concept.safalex.chatgpt.site/assets/menu/riva-breakfast-1.webp" alt="" loading="lazy"><span class="riva-logo photo-brand" aria-hidden="true"><img src="https://riva-bella-gazipasa-concept.safalex.chatgpt.site/assets/riva-original.jpg" alt="" width="640" height="480" loading="lazy"></span><span class="image-label" data-i18n="illustration">Temsili görsel</span></div><div class="feature-copy"><div><p class="feature-cat" data-i18n="morning">GÜNE GÜZEL BAŞLA</p><h3>Tabak Kahvaltı</h3><small class="original-name feature-original" lang="tr" hidden></small><span class="feature-price">450 ₺</span></div><button class="circle-add feature-add" data-id="breakfast-1" aria-label="Tabak Kahvaltı ekle">+</button></div></article>
+      <article class="feature-card"><div class="feature-image"><img src="https://riva-bella-gazipasa-concept.safalex.chatgpt.site/assets/menu/pasta.webp" alt="" loading="lazy"><span class="riva-logo photo-brand" aria-hidden="true"><img src="https://riva-bella-gazipasa-concept.safalex.chatgpt.site/assets/riva-original.jpg" alt="" width="640" height="480" loading="lazy"></span><span class="image-label" data-i18n="illustration">Temsili görsel</span></div><div class="feature-copy"><div><p class="feature-cat" data-i18n="afternoon">BİR LEZZET MOLASI</p><h3>Penne Kremalı Mantarlı</h3><small class="original-name feature-original" lang="tr" hidden></small><span class="feature-price">350 ₺</span></div><button class="circle-add feature-add" data-id="pasta-1" aria-label="Penne Kremalı Mantarlı ekle">+</button></div></article>
+      <article class="feature-card"><div class="feature-image"><img src="https://riva-bella-gazipasa-concept.safalex.chatgpt.site/assets/menu/riva-fish-5.webp" alt="" loading="lazy"><span class="riva-logo photo-brand" aria-hidden="true"><img src="https://riva-bella-gazipasa-concept.safalex.chatgpt.site/assets/riva-original.jpg" alt="" width="640" height="480" loading="lazy"></span><span class="image-label" data-i18n="illustration">Temsili görsel</span></div><div class="feature-copy"><div><p class="feature-cat" data-i18n="evening">DENİZDEN SOFRAYA</p><h3>Balık Çupra</h3><small class="original-name feature-original" lang="tr" hidden></small><span class="feature-price">650 ₺</span></div><button class="circle-add feature-add" data-id="fish-5" aria-label="Balık Çupra ekle">+</button></div></article>
+    </section>
+    <section class="menu-section" id="menu">
+      <div class="wrap">
+        <div class="section-heading"><div><p class="eyebrow" data-i18n="menuEyebrow">RIVA BELLA · GAZİPAŞA</p><h2 data-i18n-html="menuTitle">Masaya ne <em>gelsin?</em></h2><p data-i18n="menuIntro">İçinizden geleni seçin, listenizi oluşturun.</p></div><div class="menu-ornament" aria-hidden="true">•</div></div>
+        <div class="quick-choice" id="quick-choice" role="group" aria-labelledby="quick-choice-title">
+          <div class="quick-choice-heading"><p class="quick-choice-kicker">RIVA BELLA · GAZİPAŞA</p><h3 id="quick-choice-title" data-i18n="chooseTitle">Bugün ne istersiniz?</h3><p data-i18n="chooseHint">Bir kategori seçin; uygun lezzetlere göz atın.</p></div>
+          <div class="quick-choice-options">
+            <button type="button" data-quick-category="breakfast" aria-pressed="false"><span aria-hidden="true">☀</span><strong data-quick-label>Kahvaltı</strong><span aria-hidden="true">↗</span></button>
+            <button type="button" data-quick-category="pizza" aria-pressed="false"><span aria-hidden="true">🍕</span><strong data-quick-label>Pizza</strong><span aria-hidden="true">↗</span></button>
+            <button type="button" data-quick-category="fish" aria-pressed="false"><span aria-hidden="true">〰</span><strong data-quick-label>Deniz Ürünleri</strong><span aria-hidden="true">↗</span></button>
+            <button type="button" data-quick-category="desserts" aria-pressed="false"><span aria-hidden="true">✦</span><strong data-quick-label>Tatlılar</strong><span aria-hidden="true">↗</span></button>
+            <button type="button" data-quick-category="coffee" aria-pressed="false"><span aria-hidden="true">☕</span><strong data-quick-label>Sıcak İçecekler</strong><span aria-hidden="true">↗</span></button>
+          </div>
+        </div>
+        <p class="price-notice" data-i18n="priceNotice">7 Kasım 2026 tarihli geçmiş menü. Fiyatların güncelliği teyit edilmemiştir.</p>
+        <div class="searchbar"><span aria-hidden="true">⌕</span><label class="sr-only" for="search" data-i18n="searchLabel">Menüde ara</label><input id="search" type="search" data-i18n-placeholder="searchPlaceholder" placeholder="Menüde bir lezzet ara..."><button id="favorite-filter" class="favorite-filter" type="button" aria-pressed="false" title="Favoriler"><span aria-hidden="true">♡</span><span data-i18n="favorites">Favoriler</span></button></div>
+        <div id="categories" class="categories" aria-label="Menü kategorileri" data-i18n-label="categoriesLabel"></div>
+        <div class="result-top"><span id="result-count" aria-live="polite" tabindex="-1"></span><div class="view-toggle" role="group" aria-label="Görünüm" data-i18n-label="viewLabel"><button id="grid-view" type="button" aria-pressed="true" data-i18n="grid">Kartlar</button><button id="list-view" type="button" aria-pressed="false" data-i18n="list">Liste</button></div></div>
+        <div class="menu-items" id="items"></div>
+        <div id="empty" class="empty" hidden data-i18n="noResults">Burada henüz bir sonuç yok. Başka bir arama deneyin.</div>
+        <div class="more-wrap"><button id="more" class="button outline" type="button" data-i18n="showMore">Daha fazla göster</button></div>
+        <div class="menu-note"><p data-i18n="menuNote">Menü ve fiyatlar 7 Kasım 2026 tarihinde görülen orijinal QR menüden alınmıştır. Güncel fiyat ve içerikleri işletmeyle teyit ediniz. Ürün adları kaynak dilinde gösterilir.</p><span class="demo-disabled" data-i18n="originalMenu">Tüm orijinal menü ve bar seçenekleri ↗</span></div>
+      </div>
+    </section>
+    <section class="moment-banner wrap"><div class="moment-line" aria-hidden="true">•</div><div><p class="eyebrow light" data-i18n="momentEyebrow">BİRLİKTE DAHA GÜZEL</p><h2 data-i18n-html="momentTitle">Güzel bir gün,<br><em>güzel bir sofra.</em></h2><p data-i18n="momentDesc">Sevdiklerinizle paylaşacağınız bir an için yer açın.</p><a class="button sand" href="#visit" data-i18n="visitButton">Bize ulaşın ↗</a></div><span class="moment-stamp">RIVA<br>BELLA<br>•</span></section>
+    <section class="visit wrap" id="visit"><div><p class="eyebrow" data-i18n="visitEyebrow">GAZİPAŞA'DA BULUŞALIM</p><h2 data-i18n-html="visitTitle">Yolunuz denize,<br><em>masanız bize çıksın.</em></h2><p data-i18n="visitText">Riva Bella Restaurant &amp; Bar</p></div><div class="visit-details"><div><small data-i18n="address">ADRES</small><p>Cumhuriyet, Av. Kemal Akça Cad No:40/1<br>07900 Gazipaşa / Antalya</p></div><div><small data-i18n="telephone">TELEFON</small><p><span>+90 533 667 53 43</span></p></div><div class="visit-actions"><span class="button primary demo-disabled" aria-disabled="true" data-i18n="directions">Yol tarifi al ↗</span><span class="phone-link demo-disabled" aria-disabled="true" data-i18n="call">Ara ↗</span></div><p class="demo-contact-note" data-i18n="contactNotice">Bağımsız portfolyo demosu; arama ve harita bağlantıları devre dışıdır.</p></div></section>
+  </main>
+  <footer><div class="wrap footer-inner"><a class="footer-brand" href="#top" aria-label="Riva Bella"><span class="riva-logo footer-logo"><img src="https://riva-bella-gazipasa-concept.safalex.chatgpt.site/assets/riva-original.jpg" alt="Riva Bella" width="640" height="480" loading="lazy"></span></a><p data-i18n="footer">Bu çalışma, Riva Bella için hazırlanmış bağımsız bir tasarım konseptidir. Görseller temsilidir.</p><span class="demo-disabled" data-i18n="source">Orijinal menü ↗</span></div></footer>
+  <dialog id="cart-dialog" class="drawer" aria-labelledby="cart-title"><div class="drawer-top"><div><p class="eyebrow" data-i18n="yourTable">SİZİN MASANIZ</p><h2 id="cart-title" data-i18n="cartTitle">Seçimlerim</h2></div><button id="close-cart" class="close" aria-label="Kapat">×</button></div><p class="drawer-intro" data-i18n="cartDesc">Beğendiklerinizi bir arada görün. Bu demo sipariş veya ödeme almaz.</p><div id="cart-items" class="cart-items"></div><div class="cart-bottom"><div class="total-row"><strong data-i18n="estimated">Tahmini toplam</strong><strong id="cart-total">0 ₺</strong></div><p data-i18n="cartNote">Bu yalnızca bir seçim listesidir; restorana sipariş gönderilmez ve ödeme alınmaz. Fiyatlar tarihsel ve teyit edilmemiştir.</p><button id="copy-cart" class="button primary copy-button" type="button" data-i18n="copy">Listeyi kopyala</button><span id="copy-status" class="status" aria-live="polite"></span></div></dialog>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
